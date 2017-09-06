@@ -1,6 +1,6 @@
 # [Home](https://github.com/konkor/obmin/wiki)
-# [Install](#install)
-# [How-to](#how-to)
+# [Install](https://github.com/konkor/obmin/wiki/Install)
+# [How-to](https://github.com/konkor/obmin/wiki/How-to)
 # [Screenshots](https://github.com/konkor/obmin/wiki/Screenshots)
 # [Contact](https://konkor.github.io/index.html#contact)
 
