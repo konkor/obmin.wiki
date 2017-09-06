@@ -1,4 +1,3 @@
-# [**Home**](https://github.com/konkor/obmin/wiki)
 # ![logo](https://github.com/konkor/obmin/raw/master/data/icons/obmin-on.png) [**OBMIN**](#) _HTTP File Server for GNU/Linux._
 **One-Click** File Sharing Solution for your home network and even worldwide.
 -----
