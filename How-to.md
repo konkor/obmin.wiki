@@ -1,4 +1,4 @@
-## Running Obmin from a terminal with custom file configuration:
+## Running Obmin from a terminal with custom file configuration
 You are available to run server in a terminal without of using any GUI tools or run few instances with different configurations and server ports.
 ```
 obmin-server --config ./file-config.json
