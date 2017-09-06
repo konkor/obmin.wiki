@@ -15,7 +15,8 @@ Debian/Ubuntu flavors:
 sudo apt-get update
 sudo apt-get install gjs gir1.2-atk-1.0 gir1.2-glib-2.0 gir1.2-gtk-3.0 gir1.2-soup-2.4 psmisc curl gir1.2-appindicator3
 ```
-### Gnome repository [extensions.gnome.org](https://extensions.gnome.org/extension/1254/obmin/)
+### Install From Gnome repository [extensions.gnome.org](https://extensions.gnome.org/extension/1254/obmin/)
+_Notice about Gnome repo a releasing can take some time from few hours to few weeks here._
 
 ### Install on Debian/Ubuntu flavors [binary package](#sources-and-binary-packages)
 `This method is useful for almost distributions and desktop environments`
