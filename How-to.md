@@ -20,7 +20,7 @@ Example of the config is available in the binary packages `config_sample.json`:
 ]
 }
 ```
-It can be only needed parameters (_other settings will load the saved values or default ones_) to example:
+It can be only needed parameters (_other settings will load the saved values or default ones_) to an example:
 ```
 {
 "port":8088,
