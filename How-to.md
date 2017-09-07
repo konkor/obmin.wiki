@@ -1,5 +1,5 @@
 ## Running Obmin from a terminal with custom file configuration
-You are available to run server in a terminal without of using any GUI tools or run few instances with different configurations and server ports.
+You are available to run the server in a terminal without of using any GUI tools or run few instances with different configurations and server ports.
 ```
 obmin-server --config ./file-config.json
 ```
@@ -20,7 +20,7 @@ Example of the config is available in the binary packages `config_sample.json`:
 ]
 }
 ```
-It can be only needed parameters (_other settings will load from the saved values or default ones_) to example:
+It can be only needed parameters (_other settings will load the saved values or default ones_) to example:
 ```
 {
 "port":8088,
